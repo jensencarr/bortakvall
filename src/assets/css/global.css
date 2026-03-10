@@ -1,0 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Coiny&family=Honk&display=swap");
+
+body {
+  font-family: Coiny;
+}
+
+.btn-light {
+  background: linear-gradient(to bottom, #f2d324, #f02b2b);
+  opacity: 0.9;
+}
